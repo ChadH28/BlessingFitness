@@ -72,7 +72,7 @@ export default function Footer() {
               Cape Town, 8060
             </a>
             <a
-              href="tel:+27787589451"
+              href="tel:+27683723873"
               className="mt-4 inline-flex min-h-11 items-center text-sm font-bold text-foreground transition hover:text-tertiary"
             >
               +27 78 758 9451
@@ -86,7 +86,7 @@ export default function Footer() {
             All rights reserved.
           </p>
           <a
-            href="https://wa.me/27787589451"
+            href="https://wa.me/27683723873"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-11 items-center font-bold uppercase tracking-[0.12em] text-tertiary transition hover:text-foreground"

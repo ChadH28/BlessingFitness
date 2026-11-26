@@ -65,7 +65,7 @@ export default function NativeSlider({
           key={index}
           data-slide={index}
           aria-label={`Booking enquiry for ${item.title}`}
-          href={`https://wa.me/27787589451?text=Booking%20enquiry%20for%20${encodeURIComponent(
+          href={`https://wa.me/27683723873?text=Booking%20enquiry%20for%20${encodeURIComponent(
             item.title
           )}`}
           target="_blank"
