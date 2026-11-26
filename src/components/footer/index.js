@@ -75,7 +75,7 @@ export default function Footer() {
               href="tel:+27683723873"
               className="mt-4 inline-flex min-h-11 items-center text-sm font-bold text-foreground transition hover:text-tertiary"
             >
-              +27 78 758 9451
+              +27 68 372 3873
             </a>
           </div>
         </div>
