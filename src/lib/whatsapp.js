@@ -1,4 +1,4 @@
-const phoneNumber = "27787589451";
+const phoneNumber = "27683723873";
 
 export function createWhatsAppLink(message) {
   const text = encodeURIComponent(message);

@@ -13,17 +13,17 @@ const slides = [
   {
     image: "/images/new/hike.jpeg",
     label: "Move along the coast",
-    position: "center center",
+    position: "center top",
   },
   {
     image: "/images/new/box.jpeg",
     label: "Train with a local coach",
-    position: "center 45%",
+    position: "center center",
   },
   {
     image: "/images/new/kids.jpeg",
     label: "Get your kids fit and active",
-    position: "center center",
+    position: "center top",
   },
 ];
 

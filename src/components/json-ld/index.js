@@ -11,7 +11,7 @@ export default function JsonLd() {
     name: "Total Blessing Fitness and Travel Tours",
     image: "https://totalblessingfitnessandtraveltours.co.za/images/logo3.png",
     url: "https://totalblessingfitnessandtraveltours.co.za",
-    telephone: "+27787589451",
+    telephone: "+27683723873",
     address: {
       "@type": "PostalAddress",
       streetAddress: "277 Main Rd",
